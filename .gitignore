@@ -4,3 +4,8 @@ __pycache__/
 .venv/
 venv/
 *.zip
+processed/train_fully_engineered.pkl
+processed/train_preprocessed.csv
+processed/train_preprocessed.pkl
+processed/train_with_traffic.csv
+processed/train_with_traffic.pkl
