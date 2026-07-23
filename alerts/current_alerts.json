@@ -1,0 +1,32 @@
+[
+  {
+    "alert_id": "1_O3_2026-05-14_14-00-00",
+    "timestamp": "2026-05-14T16:56:43.530719",
+    "prediction_datetime": "2026-05-14 14:00:00",
+    "site_id": 1,
+    "site_name": "RK Puram",
+    "site_type": "Urban Residential",
+    "pollutant": "O3",
+    "value": 180.0,
+    "severity": "UNHEALTHY",
+    "category": "Unhealthy",
+    "health_message": "Everyone should reduce outdoor activity and avoid strenuous exercise.",
+    "threshold_exceeded": true,
+    "message": "Unhealthy - O3 at RK Puram is 180.0 ug/m3."
+  },
+  {
+    "alert_id": "1_NO2_2026-05-14_14-00-00",
+    "timestamp": "2026-05-14T16:56:43.530769",
+    "prediction_datetime": "2026-05-14 14:00:00",
+    "site_id": 1,
+    "site_name": "RK Puram",
+    "site_type": "Urban Residential",
+    "pollutant": "NO2",
+    "value": 140.0,
+    "severity": "UNHEALTHY",
+    "category": "Unhealthy",
+    "health_message": "Everyone should reduce outdoor activity and avoid strenuous exercise.",
+    "threshold_exceeded": true,
+    "message": "Unhealthy - NO2 at RK Puram is 140.0 ug/m3."
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "model_type": "GNN+Transformer",
+  "training_date": "2026-04-10 17:55:44",
+  "n_features": 58,
+  "n_sites": 7,
+  "train_samples": 128759,
+  "test_samples": 42920,
+  "architecture": {
+    "hidden_dim": 128,
+    "n_heads": 4,
+    "n_transformer_layers": 2,
+    "n_graph_layers": 2
+  },
+  "o3_metrics": {
+    "rmse": 23.662438816448898,
+    "mae": 15.423273086547852,
+    "r2": 0.41713863611221313
+  },
+  "no2_metrics": {
+    "rmse": 21.1351893302933,
+    "mae": 14.366279602050781,
+    "r2": 0.39304089546203613
+  }
+}

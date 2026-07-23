@@ -1,0 +1,50 @@
+{
+  "model_version": "v2.0",
+  "training_date": "2026-04-10 18:42:04",
+  "n_features": 36,
+  "train_samples": 128016,
+  "test_samples": 43663,
+  "hyperparameters": {
+    "n_estimators": 300,
+    "learning_rate": 0.08,
+    "max_depth": 9,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9
+  },
+  "o3_metrics": {
+    "rmse": 17.09588016493256,
+    "mae": 11.44941699249508,
+    "r2": 0.7305409526629973,
+    "ria": 0.9194423941940527
+  },
+  "no2_metrics": {
+    "rmse": 17.424294492300557,
+    "mae": 11.825172700635175,
+    "r2": 0.6061964541803502,
+    "ria": 0.8666578104918345
+  },
+  "top_features_o3": [
+    "lag_1_O3",
+    "hour",
+    "lag_2_O3",
+    "lag_1_NO2",
+    "ratio_satellite_age_hours",
+    "month",
+    "HCHO_satellite_age_hours",
+    "lag_4_O3",
+    "NO2_satellite_age_hours",
+    "lag_3_O3"
+  ],
+  "top_features_no2": [
+    "lag_1_NO2",
+    "hour",
+    "lag_2_NO2",
+    "lag_4_NO2",
+    "NO2_satellite",
+    "Latitude N",
+    "month",
+    "lag_1_O3",
+    "lag_3_NO2",
+    "lag_6_NO2"
+  ]
+}

@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TBP Alert System - Summary</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f5f5f5; }
+        h1 { color: #2c3e50; text-align: center; }
+        .summary-box { background: white; padding: 20px; border-radius: 8px; margin: 20px 0; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .metric { display: inline-block; margin: 10px 20px; }
+        .metric-value { font-size: 32px; font-weight: bold; color: #e74c3c; }
+        .metric-label { font-size: 14px; color: #7f8c8d; }
+        table { width: 100%; border-collapse: collapse; background: white; }
+        th { background-color: #34495e; color: white; padding: 12px; text-align: left; }
+        td { padding: 10px; border-bottom: 1px solid #ecf0f1; }
+        tr:hover { background-color: #f8f9fa; }
+        .alert-hazardous { background-color: #c0392b; color: white; padding: 5px 10px; border-radius: 4px; }
+        .alert-unhealthy { background-color: #e74c3c; color: white; padding: 5px 10px; border-radius: 4px; }
+        .alert-sensitive { background-color: #e67e22; color: white; padding: 5px 10px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <h1>🚨 TBP Air Quality Alert System</h1>
+    <p style="text-align: center; color: #7f8c8d;">Generated: 2026-04-10 17:58:01</p>
+
+    <div class="summary-box">
+        <h2>📊 Alert Summary</h2>
+        <div class="metric">
+            <div class="metric-value">354</div>
+            <div class="metric-label">Total Alerts</div>
+        </div>
+        <div class="metric">
+            <div class="metric-value">0</div>
+            <div class="metric-label">Hazardous</div>
+        </div>
+        <div class="metric">
+            <div class="metric-value">13</div>
+            <div class="metric-label">Unhealthy</div>
+        </div>
+        <div class="metric">
+            <div class="metric-value">7</div>
+            <div class="metric-label">Sites Affected</div>
+        </div>
+    </div>
+
+    <div class="summary-box">
+        <h2>🔴 Critical Alerts (Top 20)</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Site</th>
+                    <th>Pollutant</th>
+                    <th>Value (μg/m³)</th>
+                    <th>Severity</th>
+                    <th>Health Message</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+                <tr>
+                    <td>2024-07-07 15:00:00</td>
+                    <td>Mandir Marg</td>
+                    <td>O3</td>
+                    <td><strong>141.2</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-05 08:00:00</td>
+                    <td>ITO</td>
+                    <td>O3</td>
+                    <td><strong>140.3</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-01 09:00:00</td>
+                    <td>Vasundhara</td>
+                    <td>NO2</td>
+                    <td><strong>139.7</strong></td>
+                    <td><span class="alert-unhealthy">Unhealthy</span></td>
+                    <td>Some members of the general public may experience health effects; sensitive groups may experience more serious health effects.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-06 19:00:00</td>
+                    <td>Mandir Marg</td>
+                    <td>O3</td>
+                    <td><strong>138.7</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-02 17:00:00</td>
+                    <td>ITO</td>
+                    <td>NO2</td>
+                    <td><strong>137.4</strong></td>
+                    <td><span class="alert-unhealthy">Unhealthy</span></td>
+                    <td>Some members of the general public may experience health effects; sensitive groups may experience more serious health effects.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-04 15:00:00</td>
+                    <td>ITO</td>
+                    <td>NO2</td>
+                    <td><strong>134.2</strong></td>
+                    <td><span class="alert-unhealthy">Unhealthy</span></td>
+                    <td>Some members of the general public may experience health effects; sensitive groups may experience more serious health effects.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-01 19:00:00</td>
+                    <td>Mandir Marg</td>
+                    <td>O3</td>
+                    <td><strong>133.0</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-02 18:00:00</td>
+                    <td>Mandir Marg</td>
+                    <td>O3</td>
+                    <td><strong>131.2</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-04 16:00:00</td>
+                    <td>Vasundhara</td>
+                    <td>O3</td>
+                    <td><strong>130.5</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-04 09:00:00</td>
+                    <td>Vasundhara</td>
+                    <td>O3</td>
+                    <td><strong>130.5</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-05 17:00:00</td>
+                    <td>Vasundhara</td>
+                    <td>O3</td>
+                    <td><strong>129.5</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-03 14:00:00</td>
+                    <td>Mandir Marg</td>
+                    <td>O3</td>
+                    <td><strong>129.3</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-05 16:00:00</td>
+                    <td>Mandir Marg</td>
+                    <td>NO2</td>
+                    <td><strong>127.4</strong></td>
+                    <td><span class="alert-unhealthy">Unhealthy</span></td>
+                    <td>Some members of the general public may experience health effects; sensitive groups may experience more serious health effects.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-07 13:00:00</td>
+                    <td>Mandir Marg</td>
+                    <td>O3</td>
+                    <td><strong>127.1</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-06 16:00:00</td>
+                    <td>ITO</td>
+                    <td>O3</td>
+                    <td><strong>127.0</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-04 20:00:00</td>
+                    <td>Vasundhara</td>
+                    <td>O3</td>
+                    <td><strong>126.2</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-07 18:00:00</td>
+                    <td>ITO</td>
+                    <td>O3</td>
+                    <td><strong>126.1</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-03 23:00:00</td>
+                    <td>Mandir Marg</td>
+                    <td>O3</td>
+                    <td><strong>125.0</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-06 17:00:00</td>
+                    <td>Vasundhara</td>
+                    <td>O3</td>
+                    <td><strong>124.9</strong></td>
+                    <td><span class="alert-sensitive">Unhealthy for Sensitive Groups</span></td>
+                    <td>Members of sensitive groups may experience health effects. The general public is less likely to be affected.</td>
+                </tr>
+        
+                <tr>
+                    <td>2024-07-04 10:00:00</td>
+                    <td>Mandir Marg</td>
+                    <td>NO2</td>
+                    <td><strong>124.4</strong></td>
+                    <td><span class="alert-unhealthy">Unhealthy</span></td>
+                    <td>Some members of the general public may experience health effects; sensitive groups may experience more serious health effects.</td>
+                </tr>
+        
+            </tbody>
+        </table>
+    </div>
+
+    <div class="summary-box">
+        <h2>📈 Visualizations</h2>
+        <p><a href="severity_distribution.html">View Severity Distribution →</a></p>
+        <p><a href="site_distribution.html">View Site Distribution →</a></p>
+        <p><a href="pollutant_distribution.html">View Pollutant Distribution →</a></p>
+        <p><a href="alert_timeline.html">View Alert Timeline →</a></p>
+    </div>
+</body>
+</html>
+    

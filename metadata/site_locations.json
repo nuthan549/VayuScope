@@ -1,0 +1,44 @@
+{
+  "1": {
+    "name": "RK Puram",
+    "lat": 28.5631,
+    "lon": 77.1725,
+    "type": "Urban Residential"
+  },
+  "2": {
+    "name": "Mandir Marg",
+    "lat": 28.6369,
+    "lon": 77.2007,
+    "type": "Urban Traffic"
+  },
+  "3": {
+    "name": "ITO",
+    "lat": 28.6289,
+    "lon": 77.2496,
+    "type": "Urban Traffic"
+  },
+  "4": {
+    "name": "North Campus",
+    "lat": 28.6877,
+    "lon": 77.2064,
+    "type": "Urban Residential"
+  },
+  "5": {
+    "name": "Vivek Vihar",
+    "lat": 28.6724,
+    "lon": 77.3156,
+    "type": "Residential"
+  },
+  "6": {
+    "name": "Dwarka",
+    "lat": 28.5921,
+    "lon": 77.046,
+    "type": "Suburban"
+  },
+  "7": {
+    "name": "Vasundhara",
+    "lat": 28.6602,
+    "lon": 77.3662,
+    "type": "Industrial"
+  }
+}

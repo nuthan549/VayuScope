@@ -1,0 +1,8 @@
+timestamp,site,site_name,pollutant,value,severity,color,health_message,is_active
+2024-01-15 10:00:00,1,RK Puram,O3,125.5,UNHEALTHY_SENSITIVE,orange,Sensitive groups should reduce outdoor activities,True
+2024-01-15 11:00:00,2,Mandir Marg,NO2,95.2,MODERATE,yellow,Air quality is acceptable for most people,True
+2024-01-15 12:00:00,3,ITO,O3,168.3,UNHEALTHY,red,Everyone should limit prolonged outdoor exertion,True
+2024-01-15 14:00:00,4,North Campus,NO2,145.7,UNHEALTHY,red,Health warnings of emergency conditions,False
+2024-01-15 15:00:00,5,Vivek Vihar,O3,55.8,GOOD,green,Air quality is satisfactory,False
+2024-01-15 16:00:00,6,Dwarka,NO2,72.1,MODERATE,yellow,Unusually sensitive people should consider limiting prolonged outdoor exertion,False
+2024-01-15 17:00:00,7,Vasundhara,O3,215.6,HAZARDOUS,darkred,Health alert - everyone may experience serious health effects,True
